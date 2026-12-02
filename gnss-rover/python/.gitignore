@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+run_*.csv
+run_*.json
+run_*.png
+sim_*.csv
+sim_*.json
+sim_*.png
+nmea_*.txt
+config.json

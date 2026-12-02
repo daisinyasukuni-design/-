@@ -1,0 +1,17 @@
+{
+  "_comment": "コピーして config.json にする。origin はグラウンドの基準点(緯度経度,度)。座標は基準点からの東・北[m]",
+  "origin_lat": 35.4300000,
+  "origin_lon": 136.7600000,
+  "gnss_port": "/dev/ttyACM0",
+  "gnss_baud": 115200,
+  "correction_url": "tcp://192.168.10.2:2101",
+  "esp32_port": "/dev/ttyUSB0",
+  "tread_m": 0.30,
+  "speed_mps": 0.3,
+  "steer": "pure_pursuit",
+  "lookahead_m": 0.6,
+  "kp_y": 1.5,
+  "kp_h": 2.0,
+  "path": {"type": "rectangle", "origin": [0, 0], "width": 5, "height": 10, "heading_deg": 0},
+  "safety": {"max_cte_m": 0.5, "geofence": [-20, 40, -20, 40]}
+}
